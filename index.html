@@ -78,6 +78,35 @@
 
         <!-- Danh sách Card Tin tức -->
         <div class="news-grid">
+            <!-- Card mới: Bản cập nhật 2026.1.24.release -->
+            <article class="md3-card news-card clickable-card" onclick="openNewsModal('news-detail-3')" tabindex="0" role="button" aria-label="Xem chi tiết: Cập nhật QiWays 2026.1.24.release">
+                <div class="news-card-banner">
+                    <img src="BANNER-qw-03.png" alt="QiWays Banner 1280x720" class="banner-img" width="1280" height="720">
+                </div>
+
+                <span class="news-card-date lang-vi">19 Tháng 12, 2026</span>
+                <span class="news-card-date lang-en">December 19, 2026</span>
+
+                <h2 class="md3-card-title lang-vi" style="border-bottom: none; padding-bottom: 0; margin-bottom: 8px; color: var(--md-sys-color-on-surface);">Cập nhật QiWays 2026.1.24.release</h2>
+                <h2 class="md3-card-title lang-en" style="border-bottom: none; padding-bottom: 0; margin-bottom: 8px; color: var(--md-sys-color-on-surface);">QiWays Update 2026.1.24.release</h2>
+
+                <div class="md3-card-content" style="display: flex; flex-direction: column; flex: 1;">
+                    <p class="lang-vi">QiWays phiên bản mới có gì? Sửa lỗi chỉnh chất lượng Video trên 360p, bổ sung nhiều tính năng cho Tab Gemini, thêm xác minh danh tính và ưu hoá hiệu năng tổng thể...</p>
+                    <p class="lang-en">What's new in QiWays? Fixed video quality above 360p, added new features to the Gemini tab, identity verification, and overall performance optimizations...</p>
+
+                    <div class="card-footer-row">
+                        <div class="news-chips" style="padding-top: 0;">
+                            <span class="md3-chip lang-vi">Cập nhật</span>
+                            <span class="md3-chip lang-vi">Phiên bản mới</span>
+                            <span class="md3-chip lang-en">Update</span>
+                            <span class="md3-chip lang-en">New Release</span>
+                        </div>
+                        <span class="read-more-btn lang-vi">Xem chi tiết &rarr;</span>
+                        <span class="read-more-btn lang-en">Read more &rarr;</span>
+                    </div>
+                </div>
+            </article>
+
             <!-- Card 1: Bản tin Cập nhật Chính sách -->
             <article class="md3-card news-card clickable-card" onclick="openNewsModal('news-detail-1')" tabindex="0" role="button" aria-label="Xem chi tiết: Cập nhật Chính sách & Điều khoản Dịch vụ">
                 <div class="news-card-banner">
@@ -135,6 +164,114 @@
     </main>
 
     <!-- Dữ liệu chi tiết cho Modal (Ẩn) -->
+    <div id="news-detail-3" style="display: none;">
+        <div class="news-card-banner">
+            <img src="BANNER-qw-03.png" alt="QiWays Banner 1280x720" class="banner-img" width="1280" height="720">
+        </div>
+        <span class="news-card-date lang-vi">19 Tháng 12, 2026</span>
+        <span class="news-card-date lang-en">December 19, 2026</span>
+        <h2 class="md3-card-title lang-vi">Cập nhật QiWays 2026.1.24.release</h2>
+        <h2 class="md3-card-title lang-en">QiWays Update 2026.1.24.release</h2>
+        <div class="md3-card-content">
+            <div class="lang-vi">
+                <p>Chào bạn! Phiên bản <strong>2026.1.24.release</strong> đã chính thức ra mắt với nhiều cải tiến quan trọng tập trung vào chất lượng phát video, trải nghiệm trò chuyện trong Tab Gemini, tính bảo mật tài khoản cũng như độ mượt mà tổng thể của ứng dụng QiWays.</p>
+                <p><strong>QiWays phiên bản mới có gì?</strong></p>
+                <ul class="md3-list" style="margin-bottom: 16px;">
+                    <li class="md3-list-item">
+                        <span class="md3-list-item-headline">Sửa lỗi không thể chỉnh chất lượng Video lên mức cao hơn 360p</span>
+                        <span class="md3-list-item-supporting-text" style="margin-top: 4px; line-height: 1.6;">Khắc phục triệt để tình trạng một số video bị giới hạn ở độ phân giải 360p và không hiển thị hoặc không chuyển được lên các mức chất lượng cao hơn như 480p, 720p, 1080p... Giờ đây bạn có thể chủ động lựa chọn độ phân giải sắc nét nhất phù hợp với tốc độ mạng và màn hình thiết bị của mình.</span>
+                    </li>
+                    <li class="md3-list-item">
+                        <span class="md3-list-item-headline">Thêm nhiều tính năng vào Tab Gemini như có thể tạo được nhiều cuộc trò chuyện, xoá cuộc trò chuyện, đổi tên cuộc trò chuyện riêng lẽ</span>
+                        <span class="md3-list-item-supporting-text" style="margin-top: 4px; line-height: 1.6;">Tab Gemini nay được nâng cấp mạnh mẽ hơn về khả năng quản lý hội thoại. Bạn có thể dễ dàng tạo nhiều cuộc trò chuyện song song theo từng chủ đề khác nhau (học tập, công việc, giải trí...), đổi tên riêng cho từng cuộc trò chuyện để dễ tìm kiếm lại khi cần, và xoá bỏ những đoạn chat không còn dùng đến để không gian làm việc luôn gọn gàng, ngăn nắp.</span>
+                    </li>
+                    <li class="md3-list-item">
+                        <span class="md3-list-item-headline">Thêm xác minh danh tính của bạn trước khi sử dụng tab Gemini (Chỉ áp dụng với tài khoản tạo bằng Email)</span>
+                        <div class="md3-list-item-supporting-text" style="margin-top: 6px; display: flex; flex-direction: column; gap: 8px; line-height: 1.65;">
+                            <span>Từ phiên bản <strong>2026.1.24.release</strong>, để nâng cao mức độ an toàn và đảm bảo chất lượng dịch vụ AI cho toàn bộ cộng đồng, QiWays bổ sung bước xác minh danh tính bắt buộc trước khi người dùng truy cập và sử dụng các tính năng trong Tab Gemini.</span>
+                            <span><strong>1. Mục đích của việc xác minh:</strong><br>
+                            Việc xác minh giúp hệ thống đảm bảo mỗi tài khoản đang sử dụng Tab Gemini thuộc về một người dùng thực, hạn chế tình trạng tạo tài khoản ảo, spam yêu cầu hoặc lạm dụng tài nguyên làm ảnh hưởng đến tốc độ phản hồi và độ ổn định của ứng dụng. Đồng thời, lớp bảo mật này cũng giúp bảo vệ tốt hơn lịch sử các cuộc trò chuyện riêng tư của bạn.</span>
+                            <span><strong>2. Đối tượng áp dụng:</strong><br>
+                            Yêu cầu này <strong>chỉ áp dụng đối với các tài khoản được đăng ký trực tiếp bằng Email</strong>. Những người dùng đăng nhập bằng phương thức khác đã được xác thực sẵn (nếu có) sẽ không phải thực hiện lại bước này.</span>
+                            <span><strong>3. Quy trình và lưu ý khi thực hiện:</strong><br>
+                            Khi mở Tab Gemini lần đầu sau khi cập nhật, ứng dụng sẽ hiển thị hướng dẫn xác minh ngay trên màn hình. Bạn chỉ cần đảm bảo mình đang sử dụng địa chỉ Email chính chủ và còn quyền truy cập, sau đó làm theo các bước yêu cầu để hoàn tất. Nếu chưa thấy email xác nhận gửi về hộp thư đến, hãy kiểm tra thêm mục <em>Thư rác (Spam)</em>, <em>Quảng cáo (Promotions)</em> hoặc đợi vài phút rồi thử gửi lại.</span>
+                            <span><strong>4. Cam kết bảo mật &amp; trải nghiệm sau xác minh:</strong><br>
+                            Quá trình xác minh chỉ nhằm mục đích xác nhận quyền sở hữu tài khoản và cấp quyền truy cập vào Tab Gemini. Thông tin xác minh không được công khai và không chia sẻ cho bên thứ ba trái với Chính sách Quyền riêng tư của QiWays. Ngay khi hoàn tất xác minh, bạn có thể sử dụng đầy đủ toàn bộ tính năng mới trong Tab Gemini như tạo nhiều cuộc trò chuyện, đổi tên và xoá từng cuộc trò chuyện riêng lẻ một cách liền mạch.</span>
+                        </div>
+                    </li>
+                    <li class="md3-list-item">
+                        <span class="md3-list-item-headline">Ưu hoá hiệu năng tổng thể ứng dụng</span>
+                        <span class="md3-list-item-supporting-text" style="margin-top: 4px; line-height: 1.6;">Tinh chỉnh lại cơ chế xử lý nền, tối ưu mức sử dụng bộ nhớ RAM và cải thiện tốc độ chuyển đổi giữa các tab trong ứng dụng. Nhờ đó, QiWays khởi động nhanh hơn, phát video ổn định hơn và giảm thiểu tình trạng giật lag khi sử dụng liên tục trong thời gian dài.</span>
+                    </li>
+                    <li class="md3-list-item">
+                        <span class="md3-list-item-headline">Và còn nhiều thứ khác đang chờ bạn trong bản cập nhật này !</span>
+                        <span class="md3-list-item-supporting-text" style="margin-top: 4px; line-height: 1.6;">Ngoài các thay đổi nổi bật kể trên, bản cập nhật còn bao gồm một số tinh chỉnh nhỏ về giao diện và vá các lỗi vặt giúp nâng cao trải nghiệm hằng ngày. Hãy cập nhật ngay và tự mình khám phá nhé!</span>
+                    </li>
+                </ul>
+                <div class="modal-callout-box">
+                    💡 <strong>Mẹo nhỏ:</strong> Nếu phiên xác minh hết hạn hoặc gặp trục trặc khi nhận mã/thông báo, bạn có thể đóng mở lại Tab Gemini và yêu cầu gửi lại xác minh bất cứ lúc nào.
+                </div>
+                <p>Cảm ơn bạn đã luôn đồng hành và ủng hộ QiWays. Chúc bạn có những phút giây trải nghiệm thật tuyệt vời cùng phiên bản mới!</p>
+                <div class="modal-callout-box">
+                    <strong>Phiên bản:</strong> 2026.1.24.release<br>
+                    <strong>Người đăng:</strong> Em Qizi (19/12/2026)
+                </div>
+            </div>
+
+            <div class="lang-en">
+                <p>Hello! Version <strong>2026.1.24.release</strong> is now officially available, bringing important improvements focused on video playback quality, conversation management in the Gemini Tab, account security, and overall smoothness across QiWays.</p>
+                <p><strong>What's new in this QiWays release?</strong></p>
+                <ul class="md3-list" style="margin-bottom: 16px;">
+                    <li class="md3-list-item">
+                        <span class="md3-list-item-headline">Fixed an issue preventing video quality from being set higher than 360p</span>
+                        <span class="md3-list-item-supporting-text" style="margin-top: 4px; line-height: 1.6;">Resolved the bug where some videos were stuck at 360p and could not switch to higher resolutions such as 480p, 720p, or 1080p. You can now freely choose the crispest quality suited to your network connection and device screen.</span>
+                    </li>
+                    <li class="md3-list-item">
+                        <span class="md3-list-item-headline">Added more features to the Gemini Tab, including creating multiple chats, deleting chats, and renaming individual chats</span>
+                        <span class="md3-list-item-supporting-text" style="margin-top: 4px; line-height: 1.6;">The Gemini Tab now offers much better conversation management. You can create multiple parallel chats for different topics (study, work, entertainment...), rename each conversation individually for easy lookup, and delete old threads you no longer need to keep everything neat and organized.</span>
+                    </li>
+                    <li class="md3-list-item">
+                        <span class="md3-list-item-headline">Added identity verification before using the Gemini tab (applies only to accounts created with Email)</span>
+                        <div class="md3-list-item-supporting-text" style="margin-top: 6px; display: flex; flex-direction: column; gap: 8px; line-height: 1.65;">
+                            <span>Starting with version <strong>2026.1.24.release</strong>, to strengthen security and maintain reliable AI service quality for the entire community, QiWays introduces a required identity verification step before users can access and use features in the Gemini Tab.</span>
+                            <span><strong>1. Why identity verification is required:</strong><br>
+                            Verification helps ensure that each account using the Gemini Tab belongs to a real user, preventing fake accounts, automated spam, and resource abuse that could slow down responses or affect app stability. It also adds an extra layer of protection for your private conversation history.</span>
+                            <span><strong>2. Who this applies to:</strong><br>
+                            This requirement <strong>applies only to accounts registered directly with Email</strong>. Users signing in through other already-verified methods (if available) will not need to complete this extra step.</span>
+                            <span><strong>3. How to complete verification &amp; tips:</strong><br>
+                            When opening the Gemini Tab for the first time after updating, the app will display on-screen instructions. Make sure you have access to the Email address linked to your account and follow the prompts to finish verification. If you don't see the verification message in your inbox right away, please check your <em>Spam/Junk</em> or <em>Promotions</em> folder, or wait a few minutes and try resending.</span>
+                            <span><strong>4. Privacy &amp; experience after verification:</strong><br>
+                            Verification is used solely to confirm account ownership and grant access to the Gemini Tab. Your verification details are never made public or shared with third parties outside of QiWays' Privacy Policy. Once verified, you can smoothly enjoy all the new Gemini Tab capabilities, including creating multiple chats, renaming chats, and deleting individual conversations.</span>
+                        </div>
+                    </li>
+                    <li class="md3-list-item">
+                        <span class="md3-list-item-headline">Optimized overall application performance</span>
+                        <span class="md3-list-item-supporting-text" style="margin-top: 4px; line-height: 1.6;">Refined background processing, optimized RAM usage, and improved tab-switching responsiveness throughout the app. QiWays now launches faster, plays videos more smoothly, and reduces stutter during extended sessions.</span>
+                    </li>
+                    <li class="md3-list-item">
+                        <span class="md3-list-item-headline">And much more waiting for you in this update!</span>
+                        <span class="md3-list-item-supporting-text" style="margin-top: 4px; line-height: 1.6;">Alongside the highlights above, this release includes minor UI polish and various bug fixes to make everyday usage even better. Update now and explore everything for yourself!</span>
+                    </li>
+                </ul>
+                <div class="modal-callout-box">
+                    💡 <strong>Tip:</strong> If your verification session expires or you run into trouble receiving the message, simply reopen the Gemini Tab and request verification again at any time.
+                </div>
+                <p>Thank you for supporting QiWays. Enjoy exploring everything new in this release!</p>
+                <div class="modal-callout-box">
+                    <strong>Version:</strong> 2026.1.24.release<br>
+                    <strong>Author:</strong> Em Qizi (19/12/2026)
+                </div>
+            </div>
+
+            <div class="news-chips" style="margin-top: 20px;">
+                <span class="md3-chip lang-vi">Cập nhật</span>
+                <span class="md3-chip lang-vi">Phiên bản mới</span>
+                <span class="md3-chip lang-en">Update</span>
+                <span class="md3-chip lang-en">New Release</span>
+            </div>
+        </div>
+    </div>
+
     <div id="news-detail-1" style="display: none;">
         <div class="news-card-banner">
             <img src="BANNER-qw-02.png" alt="QiWays Banner 1280x720" class="banner-img" width="1280" height="720">
@@ -269,11 +406,14 @@
             // 3. Hỗ trợ thêm các từ khóa alias thân thiện
             const policyAliases = ['policy', 'privacy', 'terms', 'chinh-sach', 'dieu-khoan', 'news-1', 'news-policy'];
             const welcomeAliases = ['welcome', 'chao-mung', 'news-2', 'news-welcome'];
+            const release20260124Aliases = ['update', 'release', 'changelog', 'news-3', '2026.1.24.release', 'v2026.1.24.release'];
 
             if (policyAliases.includes(target)) {
                 openNewsModal('news-detail-1', false);
             } else if (welcomeAliases.includes(target)) {
                 openNewsModal('news-detail-2', false);
+            } else if (release20260124Aliases.includes(target)) {
+                openNewsModal('news-detail-3', false);
             }
         }
 
